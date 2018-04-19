@@ -18,7 +18,7 @@ _Listen 3128<br>_
 3. Launch cntlm as daemon<br>
 `sudo /usr/sbin/cntlm -c /etc/cntlm.conf -M http://ya.ru`<br><br>
 It will ask your password, type it
-You'll get PassNTLMv2 hash, copy it and uncomment PassNTLMv2 line in /etc/cntlm.conf, copying your own
+You'll get PassNTLMv2 hash, copy it and uncomment PassNTLMv2 line in /etc/cntlm.conf, inserting your own
 
 4. Set up {http, https}_proxy. Notice that from console it will be installed for current and inherit session<br><br>
 `export http_proxy=http://localhost:3128`<br>
